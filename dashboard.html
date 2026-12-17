@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Book Recommendation Header</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #0f2c6b, #1e4fa3);
+    }
+
+    .header {
+        padding: 30px 60px;
+        color: white;
+    }
+
+    .header-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .logo-section i {
+        font-size: 40px;
+        color: #4dd0ff;
+    }
+
+    .title {
+        font-size: 32px;
+        font-weight: 600;
+    }
+
+    .search-container {
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .search-box {
+        display: flex;
+        width: 60%;
+        background: white;
+        border-radius: 40px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .search-box input {
+        flex: 1;
+        padding: 18px 25px;
+        border: none;
+        outline: none;
+        font-size: 16px;
+    }
+
+    .search-box button {
+        background: #ff7a18;
+        border: none;
+        padding: 0 30px;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .icons {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .icons i {
+        font-size: 22px;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .notification-badge {
+        position: absolute;
+        top: -8px;
+        right: -8px;
+        background: red;
+        color: white;
+        font-size: 12px;
+        border-radius: 50%;
+        padding: 3px 6px;
+    }
+
+    .profile {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #4dd0ff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: #003366;
+        cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+        .search-box {
+            width: 90%;
+        }
+        .title {
+            font-size: 22px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="header">
+    <div class="header-top">
+        <div class="logo-section">
+            <i class="fas fa-book-open"></i>
+            <div class="title">AI-Powered Book Recommendation System</div>
+        </div>
+
+        <div class="icons">
+            <div style="position: relative;">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+            <div class="profile">U</div>
+        </div>
+    </div>
+
+    <div class="search-container">
+        <div class="search-box">
+            <input type="text" placeholder="Search for books, genres, or topics...">
+            <button>
+                <i class="fas fa-wave-square"></i>
+                NLP Search
+            </button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
