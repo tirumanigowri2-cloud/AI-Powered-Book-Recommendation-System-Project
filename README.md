@@ -51,4 +51,4 @@ To recommend relevant books using NLP and content similarity.
 
 ##👩‍💻 Author
 
-AI-Powered Book Recommendation Framework Using NLP Project
+Gowri Tirumani
